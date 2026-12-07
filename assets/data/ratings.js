@@ -11,7 +11,7 @@
    url    — dokad prowadzi klikniecie w kafelek
    ========================================================================= */
 window.TATRAPART_RATINGS = {
-  updated: '2026-11-30',
+  updated: '2026-12-07',
   items: [
     {
       id: 'booking',
@@ -26,7 +26,7 @@ window.TATRAPART_RATINGS = {
       label: 'Airbnb',
       score: 4.89,
       max: 5,
-      count: 116,
+      count: 121,
       url: 'https://www.airbnb.com/users/show/489507548'
     },
     {
