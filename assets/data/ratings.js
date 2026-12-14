@@ -11,14 +11,14 @@
    url    — dokad prowadzi klikniecie w kafelek
    ========================================================================= */
 window.TATRAPART_RATINGS = {
-  updated: '2026-12-07',
+  updated: '2026-12-14',
   items: [
     {
       id: 'booking',
       label: 'Booking.com',
       score: 9.6,
       max: 10,
-      count: 128,
+      count: 127,
       url: 'https://www.booking.com/hotel/pl/gawra-tatrzanska.pl.html'
     },
     {
@@ -26,7 +26,7 @@ window.TATRAPART_RATINGS = {
       label: 'Airbnb',
       score: 4.89,
       max: 5,
-      count: 121,
+      count: 122,
       url: 'https://www.airbnb.com/users/show/489507548'
     },
     {
